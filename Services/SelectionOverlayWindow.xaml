@@ -1,0 +1,22 @@
+<Window x:Class="ScreenTranslatorLite.Services.SelectionOverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        AllowsTransparency="True"
+        Background="#66000000"
+        Topmost="True"
+        ShowInTaskbar="False"
+        Cursor="Cross"
+        KeyDown="Window_KeyDown"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown"
+        MouseMove="Window_MouseMove"
+        MouseLeftButtonUp="Window_MouseLeftButtonUp">
+    <Canvas x:Name="RootCanvas">
+        <Rectangle x:Name="SelectionRect"
+                   Stroke="#5DE878"
+                   StrokeThickness="2"
+                   Fill="#225DE878"
+                   Visibility="Collapsed" />
+    </Canvas>
+</Window>
